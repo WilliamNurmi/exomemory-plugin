@@ -25,7 +25,6 @@ This repository is generated from the Exomem source repository
 | `skills/setup/` | Guided setup: install Exomem, request exports, import them, connect assistants |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude plugin manifest and its MCP server entry |
 | `.claude-plugin/marketplace.json` | Lets Claude Code install the plugin straight from this repository |
-| `plugin.json`, `mcp.json` | OpenAI (ChatGPT and Codex) plugin manifest and its MCP server entry |
 
 ## What it runs, sends and fetches
 
